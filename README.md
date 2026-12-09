@@ -5,7 +5,7 @@ small programming puzzles released each December from 2015 onward.
 
 ## Progress
 
-🌟 **508 / 524 stars** across all 11 years (2015–2025).
+🌟 **521 / 548 stars** across all 12 years (2015–2026).
 
 | Year | Folder |
 |------|--------|
@@ -20,6 +20,7 @@ small programming puzzles released each December from 2015 onward.
 | 2023 | [`AdventOfCode2023/`](./AdventOfCode2023) |
 | 2024 | [`AdventOfCode2024/`](./AdventOfCode2024) |
 | 2025 | [`AdventOfCode2025/`](./AdventOfCode2025) |
+| 2026 | [`AdventOfCode2026/`](./AdventOfCode2026) |
 
 ## About
 
