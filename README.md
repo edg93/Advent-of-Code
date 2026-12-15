@@ -5,7 +5,7 @@ small programming puzzles released each December from 2015 onward.
 
 ## Progress
 
-🌟 **525 / 548 stars** across all 12 years (2015–2026).
+🌟 **529 / 548 stars** across all 12 years (2015–2026).
 
 | Year | Folder |
 |------|--------|
